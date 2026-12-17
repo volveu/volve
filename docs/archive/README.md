@@ -19,15 +19,4 @@ Open [index.html](index.html) from a local copy of this directory for the offlin
 
 ## The pitch
 
-1. [The volunteering challenge](slides/slide-01.png)
-2. [Organising events in group chats](slides/slide-02.png)
-3. [The opportunity in Singapore](slides/slide-03.png)
-4. [Finding an event](slides/slide-04.png)
-5. [Tracking participation](slides/slide-05.png)
-6. [Tools for nonprofit organisers](slides/slide-06.png)
-7. [Design priorities](slides/slide-07.png)
-8. [Recognition and certificates](slides/slide-08.png)
-9. [The project team](slides/slide-09.png)
-10. [Closing slide](slides/slide-10.png)
-
-These are static captures from the submission. The slides describe the proposal as it was presented at the hackathon.
+[Download the standalone HTML presentation](presentation.html) with the download button on GitHub. Open it locally to see the ten original slides. Use the left and right keys, swipe on a phone or print the deck. No installation or network connection is required.

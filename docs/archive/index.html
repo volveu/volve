@@ -214,7 +214,7 @@
     </style>
   </head>
   <body>
-    <nav><strong>Hack4Good 2024</strong><a href="#screens">Screens</a><a href="#pitch">Slides</a></nav>
+    <nav><strong>Hack4Good 2024</strong><a href="#screens">Screens</a><a href="presentation.html">Slides</a></nav>
     <main>
       <header>
         <small>Singapore · February 2024</small>
@@ -307,49 +307,7 @@
           </figcaption>
         </figure>
       </div>
-      <h2 id="pitch">The original pitch</h2>
-      <div class="grid">
-        <figure>
-          <a href="slides/slide-01.png"><img src="slides/slide-01.png" alt="The volunteering challenge" /></a>
-          <figcaption><small>01</small><strong>The volunteering challenge</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-02.png"><img src="slides/slide-02.png" alt="Organising events in group chats" /></a>
-          <figcaption><small>02</small><strong>Organising events in group chats</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-03.png"><img src="slides/slide-03.png" alt="The opportunity in Singapore" /></a>
-          <figcaption><small>03</small><strong>The opportunity in Singapore</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-04.png"><img src="slides/slide-04.png" alt="Finding an event" /></a>
-          <figcaption><small>04</small><strong>Finding an event</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-05.png"><img src="slides/slide-05.png" alt="Tracking participation" /></a>
-          <figcaption><small>05</small><strong>Tracking participation</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-06.png"><img src="slides/slide-06.png" alt="Tools for nonprofit organisers" /></a>
-          <figcaption><small>06</small><strong>Tools for nonprofit organisers</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-07.png"><img src="slides/slide-07.png" alt="Design priorities" /></a>
-          <figcaption><small>07</small><strong>Design priorities</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-08.png"><img src="slides/slide-08.png" alt="Recognition and certificates" /></a>
-          <figcaption><small>08</small><strong>Recognition and certificates</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-09.png"><img src="slides/slide-09.png" alt="The project team" /></a>
-          <figcaption><small>09</small><strong>The project team</strong></figcaption>
-        </figure>
-        <figure>
-          <a href="slides/slide-10.png"><img src="slides/slide-10.png" alt="Closing slide" /></a>
-          <figcaption><small>10</small><strong>Closing slide</strong></figcaption>
-        </figure>
-      </div>
+      <h2><a href="presentation.html">Open the original pitch →</a></h2>
       <footer>Hack4Good 2024 · <a href="https://devpost.com/software/volve">Project on Devpost</a></footer>
     </main>
     <dialog aria-label="Project gallery">
@@ -372,7 +330,7 @@
         const image = dialog.querySelector('img')
         image.alt = link.firstElementChild.alt
         image.src = link.href
-        dialog.querySelector('span').textContent = (index < 10 ? 'Screen ' : 'Slide ') + ((index % 10) + 1) + ' / 10'
+        dialog.querySelector('span').textContent = 'Screen ' + (index + 1) + ' / ' + photos.length
         dialog.querySelector('p').textContent = link.nextElementSibling.querySelector('p')?.textContent || image.alt
         previous.disabled = !index
         next.disabled = index === photos.length - 1
